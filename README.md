@@ -48,7 +48,7 @@ I'm an undergraduate student in Information Communication Technology at the Univ
 
 | Project | Description | Tech |
 |---|---|---|
-| [Rabbit Maze Game](https://github.com/thisura-maleesha) | Interactive maze game with pathfinding logic | Processing (Java) |
+| [Rabbit Maze Game](https://github.com/thisura-maleesha/rabbit-maze-game) | Interactive maze game with pathfinding logic | Processing (Java) |
 | [Bookshop Web App](https://github.com/thisura-maleesha) | Responsive bookshop website | HTML, CSS |
 | [Birthday Project](https://thisura-maleesha.github.io/birthday-project/) | Animated interactive birthday surprise | HTML, CSS, JavaScript |
 
