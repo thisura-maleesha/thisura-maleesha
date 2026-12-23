@@ -1,70 +1,46 @@
-<div align="center">
+[![Thisura Maleesha • Aspiring developer • Web development, computer vision and games. A pixel rabbit follows a path through a maze to a carrot.](./banner.png)](https://github.com/thisura-maleesha/rabbit-maze-game)
 
-# S.D.Thisura Maleesha Rathnathilaka
+Hi, I'm **S. D. Thisura Maleesha Rathnathilaka** from Ratnapura, Sri Lanka. I'm a **BICT (Hons)** undergraduate at the **University of Vavuniya**. I enjoy building games, designing websites and experimenting with computer vision.
 
-**BICT (Hons) · University of Vavuniya, Sri Lanka · Aspiring Developer**
+## PowerVerse
 
-[![GitHub followers](https://img.shields.io/github/followers/thisura-maleesha?label=Follow&style=social)](https://github.com/thisura-maleesha)
-[![Profile Views](https://komarev.com/ghpvc/?username=thisura-maleesha&color=blueviolet&style=flat-square&label=Profile+Views)](https://github.com/thisura-maleesha)
+I built [PowerVerse](https://github.com/thisura-maleesha/PowerVerse-AI-Hand-Gesture-System) with Python, OpenCV and MediaPipe. It turns hand gestures into **12 real-time effects** using a webcam.
 
-</div>
+[![PowerVerse demo showing a golden shield, lightning between two fingertips and a violet portal between two palms](./preview.gif)](https://github.com/thisura-maleesha/PowerVerse-AI-Hand-Gesture-System#gesture-guide)
 
----
+Show your palm and a golden shield appears. Make a fist, wait for **OPEN NOW**, then open your hand to fire a blast. Both gestures end in the same pose, so I used the previous frames to tell them apart.
 
-## About Me
+[View code](https://github.com/thisura-maleesha/PowerVerse-AI-Hand-Gesture-System/blob/main/main.py) · [Run it locally](https://github.com/thisura-maleesha/PowerVerse-AI-Hand-Gesture-System#installation) · [See all 12 gestures](https://github.com/thisura-maleesha/PowerVerse-AI-Hand-Gesture-System#gesture-guide)
 
-I'm an undergraduate student in Information Communication Technology at the University of Vavuniya, Sri Lanka. I enjoy building web experiences and exploring creative ways to combine design with code.
+## More projects
 
-- 📍 Ratnapura, Sri Lanka
-- 📬 [thisuramaleesha099@gmail.com](mailto:thisuramaleesha099@gmail.com)
-- 🌱 Currently learning and growing as a developer
+| Project | What you can do | Built with |
+| --- | --- | --- |
+| [Rabbit Maze Game](https://github.com/thisura-maleesha/rabbit-maze-game) | Reach the carrot before you run out of time or moves. | Processing (Java) |
+| [Bookshop Web App](https://github.com/thisura-maleesha/bookshop-web-app) | Browse our team’s book catalogue by category. [View demo](https://thisura-maleesha.github.io/bookshop-web-app/) | HTML, CSS |
+| [Birthday Surprise](https://github.com/thisura-maleesha/birthday-project) | Open a birthday letter and flip through photos. [View demo](https://thisura-maleesha.github.io/birthday-project/) | HTML, CSS, JavaScript |
 
----
+## Languages and tools
 
-## 💻 Programming Languages
+**Languages** &nbsp; `C#` `Python` `Java` `C++` `C` `JavaScript`  
+**Web** &nbsp; `HTML5` `CSS3`  
+**Computer vision** &nbsp; `OpenCV` `MediaPipe` `NumPy`  
+**Games and hardware** &nbsp; `Processing` `Arduino`
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<details>
+<summary><strong>GitHub activity</strong></summary>
 
----
+<p align="center">
+  <a href="https://github.com/thisura-maleesha?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/thisura-maleesha?label=Followers&amp;style=flat-square&amp;labelColor=182039&amp;color=62E6C7"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=thisura-maleesha&amp;color=7056bd&amp;style=flat-square&amp;label=Profile+views">
+</p>
+<p align="center">
+  <img width="54%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=thisura-maleesha&amp;theme=tokyonight&amp;hide_border=true">
+  <img width="40%" alt="Repositories by primary language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thisura-maleesha&amp;theme=tokyonight">
+</p>
 
-## 🎨 Frontend Development
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
----
-
-## 🔌 Other
-
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-
----
-
-
-## Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Rabbit Maze Game](https://github.com/thisura-maleesha/rabbit-maze-game) | Interactive maze game with pathfinding logic | Processing (Java) |
-| [Bookshop Web App](https://thisura-maleesha.github.io/bookshop-web-app/loging%20page.html) | Responsive bookshop website | HTML, CSS |
-| [Birthday Project](https://thisura-maleesha.github.io/birthday-project/) | Animated interactive birthday surprise | HTML, CSS, JavaScript |
+</details>
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=thisura-maleesha&hide_border=true&theme=default" />
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thisura-maleesha&theme=default&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-<sub>Open to collaborations and learning opportunities · Sri Lanka 🇱🇰</sub>
-</div>
+**Let's connect** · I'm open to collaborations and learning opportunities. [thisuramaleesha099@gmail.com](mailto:thisuramaleesha099@gmail.com)
